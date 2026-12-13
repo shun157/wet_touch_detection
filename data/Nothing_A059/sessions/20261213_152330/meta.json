@@ -1,0 +1,20 @@
+{
+  "session_id": "20261213_152330",
+  "started_at": "2026-12-13T15:23:30+0900",
+  "condition": "水滴多",
+  "note": "",
+  "trial_count": 50,
+  "target_radius_dp": 8,
+  "device": {
+    "manufacturer": "Nothing",
+    "model": "A059",
+    "sdk_int": 36,
+    "width_px": 1080,
+    "height_px": 2203,
+    "density": 2.625,
+    "xdpi": 386.3659973144531,
+    "ydpi": 386.9859924316406
+  },
+  "time_base": "SystemClock.uptimeMillis (MotionEvent.eventTime)",
+  "coordinates": "px, collection view local (fullscreen)"
+}

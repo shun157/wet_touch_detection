@@ -1,0 +1,2 @@
+trial,valid,condition,target_x,target_y,area_w,area_h,shown_at,first_down_at,last_up_at,first_down_x,first_down_y,dx,dy,down_count,max_pointers
+0,1,水滴多,210.56825,1837.9764,1080,2392,91772796,91773467,91836294,636.41113,1531.3594,425.8429,-306.61707,89,3

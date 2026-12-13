@@ -1,0 +1,9 @@
+trial,valid,condition,target_x,target_y,area_w,area_h,shown_at,first_down_at,last_up_at,first_down_x,first_down_y,dx,dy,down_count,max_pointers,carried_contacts,ended_by,hit_down_at,hit_down_x,hit_down_y,hit_dx,hit_dy,ghost_downs
+0,1,水膜,230.80756,2123.9314,1080,2392,93584487,93584800,93586013,876.1885,1632.3174,645.3809,-491.614,16,3,0,timeout,-1,NaN,NaN,NaN,NaN,16
+1,1,水膜,728.00195,1648.6377,1080,2392,93589889,-1,-1,NaN,NaN,NaN,NaN,0,0,0,timeout,-1,NaN,NaN,NaN,NaN,0
+2,1,水膜,411.8091,2031.5815,1080,2392,93595287,-1,-1,NaN,NaN,NaN,NaN,0,0,0,timeout,-1,NaN,NaN,NaN,NaN,0
+3,1,水膜,568.0765,1528.2257,1080,2392,93600665,-1,-1,NaN,NaN,NaN,NaN,0,0,0,timeout,-1,NaN,NaN,NaN,NaN,0
+4,1,水膜,786.52026,1368.6849,1080,2392,93606036,-1,-1,NaN,NaN,NaN,NaN,0,0,0,timeout,-1,NaN,NaN,NaN,NaN,0
+5,1,水膜,696.87225,885.48615,1080,2392,93611433,-1,-1,NaN,NaN,NaN,NaN,0,0,0,timeout,-1,NaN,NaN,NaN,NaN,0
+6,1,水膜,645.3451,1946.5093,1080,2392,93616822,-1,-1,NaN,NaN,NaN,NaN,0,0,0,timeout,-1,NaN,NaN,NaN,NaN,0
+7,1,水膜,792.80115,2261.745,1080,2392,93622199,-1,-1,NaN,NaN,NaN,NaN,0,0,0,timeout,-1,NaN,NaN,NaN,NaN,0

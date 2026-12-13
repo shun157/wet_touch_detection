@@ -1,0 +1,20 @@
+{
+  "session_id": "20261213_161139",
+  "started_at": "2026-12-13T16:11:39+0900",
+  "condition": "水滴少",
+  "note": "",
+  "trial_count": 50,
+  "target_radius_dp": 8,
+  "device": {
+    "manufacturer": "OPPO",
+    "model": "CPH2199",
+    "sdk_int": 31,
+    "width_px": 1080,
+    "height_px": 2242,
+    "density": 3,
+    "xdpi": 403.4110107421875,
+    "ydpi": 406.3999938964844
+  },
+  "time_base": "SystemClock.uptimeMillis (MotionEvent.eventTime)",
+  "coordinates": "px, collection view local (fullscreen)"
+}
